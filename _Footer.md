@@ -1,0 +1,1 @@
+(c) Alexandre - 2026 
